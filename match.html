@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matchmaking 💜 | SkillSwap</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .match-box {
+      background-color: #fdf5ff;
+      padding: 40px;
+      border-radius: 30px;
+      border: 2px solid #e1caff;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .heart {
+      font-size: 2rem;
+      animation: beat 1.2s infinite alternate;
+    }
+    @keyframes beat {
+      to { transform: scale(1.2); }
+    }
+  </style>
+  <script>
+    function findMatch() {
+      const skills = ["Cooking", "Drawing", "Coding", "Singing", "Dancing", "Photography"];
+      const random = skills[Math.floor(Math.random() * skills.length)];
+      document.getElementById("matchResult").textContent = "💞 You matched with someone who loves " + random + "! 💕";
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>SkillSwap 💜</h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="tutorials.html">Tutorials</a>
+      <a href="match.html">Matchmaking</a>
+      <a href="about.html">About Us</a>
+    </nav>
+  </header>
+
+  <div class="page-container">
+    <div class="match-box">
+      <h3>💞 Find Your Skill Buddy!</h3>
+      <p>Click the button to meet your next learning friend 🌸</p>
+      <button class="cute-btn" onclick="findMatch()">Find My Match 💕</button>
+      <p id="matchResult" style="margin-top:20px; font-weight:bold;"></p>
+      <div class="heart">💜</div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2025 SkillSwap | Made with Group 5 as their capstone project</p>
+  </footer>
+</body>
+</html>
